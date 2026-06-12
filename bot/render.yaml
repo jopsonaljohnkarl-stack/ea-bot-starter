@@ -1,0 +1,16 @@
+# Optional: deploy to Render so the bot runs 24/7 (see SETUP.md, step 6).
+# In the Render dashboard, set the three environment variables from your .env —
+# never commit the .env file itself.
+services:
+  - type: web
+    name: ea-bot
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: SLACK_BOT_TOKEN
+        sync: false
+      - key: SLACK_APP_TOKEN
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
