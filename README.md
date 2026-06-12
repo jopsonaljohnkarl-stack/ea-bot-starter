@@ -14,7 +14,7 @@ It **drafts, you send** — the bot never sends anything outside Slack on its ow
 
 If you use Claude Code, this is the entire setup. Open Claude Code in your workspace and paste:
 
-> Install the EA bot from this repo into my project, then walk me through setup: [REPO_URL]
+> Install the EA bot from https://github.com/jopsonaljohnkarl-stack/ea-bot-starter into my project, then walk me through setup.
 > Start by reading INSTALL.md in that repo and following it exactly.
 
 Your Claude will copy the bot in, then guide you click-by-click through connecting Slack and Claude (about 20–30 minutes, no coding). It can test everything itself as you go.
